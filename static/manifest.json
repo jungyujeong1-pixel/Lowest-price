@@ -1,0 +1,17 @@
+{
+  "name": "최저가 검색",
+  "short_name": "최저가",
+  "description": "식품·생필품·가전 쇼핑몰별 배송비 포함 최저가 비교",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
