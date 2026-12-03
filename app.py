@@ -223,6 +223,16 @@ def icon():
     return send_from_directory("static", "icon.svg")
 
 
+@app.get("/icon-192.png")
+def icon_192():
+    return send_from_directory("static", "icon-192.png")
+
+
+@app.get("/icon-512.png")
+def icon_512():
+    return send_from_directory("static", "icon-512.png")
+
+
 @app.get("/api/load")
 def load():
     return jsonify(presets=PRESETS)
